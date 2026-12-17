@@ -1,0 +1,118 @@
+---- boxing
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+{
+  start: {
+    active: undefined,
+    position: [ -10.90000548225182, 0.00601763731974643, 0.00001108047921682953 ],
+    body: {
+      x: -10.900005340576172,
+      y: 0.006017637439072132,
+      z: 0.00001108047945308499
+    },
+    job: undefined,
+    cash: 0,
+    remaining: undefined,
+    health: undefined,
+    opponent: undefined,
+    result: undefined,
+    combo: undefined,
+    hits: undefined,
+    blocks: undefined,
+    yaw: 0
+  },
+  returned: {
+    active: false,
+    position: [
+      -10.900003808470036,
+      0.006099561110022481,
+      0.000011223959864636868
+    ],
+    body: {
+      x: -10.900003433227539,
+      y: 0.006099561229348183,
+      z: 0.000011223959518247284
+    },
+    job: undefined,
+    cash: 0,
+    remaining: 3426,
+    health: 100,
+    opponent: 81,
+    result: undefined,
+    combo: 1,
+    hits: 1,
+    blocks: 1,
+    yaw: 0
+  },
+  drift: 0.00008194101259659284,
+  round0: {
+    active: true,
+    position: [
+      -10.900005714204656,
+      0.005998856785299725,
+      0.000011223959864636868
+    ],
+    body: {
+      x: -10.900005340576172,
+      y: 0.005998856853693724,
+      z: 0.000011223959518247284
+    },
+    job: undefined,
+    cash: 100,
+    remaining: 2539,
+    health: 37,
+    opponent: 0,
+    result: 'win',
+    combo: 6,
+    hits: 10,
+    blocks: 0,
+    yaw: 0
+  },
+  speed: '11 MPH',
+  reloaded: {
+    active: undefined,
+    position: [
+      -10.900005809818433,
+      0.006098997339722703,
+      0.00001077798629545157
+    ],
+    body: {
+      x: -10.900005340576172,
+      y: 0.006098997313529253,
+      z: 0.000010777986062748823
+    },
+    job: undefined,
+    cash: 100,
+    remaining: undefined,
+    health: undefined,
+    opponent: undefined,
+    result: undefined,
+    combo: undefined,
+    hits: undefined,
+    blocks: undefined,
+    yaw: 0
+  },
+  passed: true
+} []
+passed boxing
+---- boxing-offline
+{
+  requests: [],
+  errors: [],
+  offline: true,
+  loss: 'Defeat0 hits · 0 blocks · Best combo ×0',
+  opponent: '26',
+  speed: '15 MPH',
+  passed: true
+}
+passed boxing-offline
+---- production
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+storage notice Session only · Storage unavailable
+Last Light   ผ่านเส้นเริ่มไปทางเหนือ 15 MPH
+passed production

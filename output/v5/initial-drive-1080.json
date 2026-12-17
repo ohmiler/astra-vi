@@ -1,0 +1,51 @@
+{
+  "height": 1080,
+  "end": {
+    "pos": {
+      "x": -52.52477264404297,
+      "y": 0.5651683807373047,
+      "z": -277.356689453125
+    },
+    "phase": "ChoiceOpen",
+    "hits": 2,
+    "time": 22.55,
+    "balance": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "preset": "Medium"
+  },
+  "duration": 60002.899999999994,
+  "total": {
+    "frames": 7916,
+    "median": 5.599999999998545,
+    "p95": 11.30000000000291,
+    "avgCalls": 1083,
+    "avgTriangles": 937382
+  },
+  "luma": {
+    "frames": 6592,
+    "median": 5.599999999998545,
+    "p95": 16.599999999998545,
+    "avgCalls": 1139,
+    "avgTriangles": 1014518
+  },
+  "key": {
+    "frames": 1324,
+    "median": 5.599999999991269,
+    "p95": 11.099999999998545,
+    "avgCalls": 802,
+    "avgTriangles": 553335
+  },
+  "arch": {
+    "frames": 0,
+    "avgCalls": null,
+    "avgTriangles": null
+  },
+  "prism": {
+    "frames": 0,
+    "avgCalls": null,
+    "avgTriangles": null
+  }
+}

@@ -1,0 +1,72 @@
+
+> astra-vi@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ countdown locks actions and rings once, one contact per animation (4.5572ms)
+✔ out of reach, insufficient energy, recovery and buffered follow-up (1.4201ms)
+✔ a timed guard, a held guard and an exhausted guard have different outcomes (0.583ms)
+✔ a dodge has a limited window and a direction (0.5486ms)
+✔ simultaneous contacts, time decisions and end-of-round immutability (0.3627ms)
+✔ first victory paid once per rival, records survive reload, defeat and exit never pay (1.1824ms)
+✔ all three rivals finish a bout against idle or permanent guard, ring bounds hold (49.0176ms)
+✔ a full win at 30, 60 and 120 fps has identical results and combo count (15.7812ms)
+6 sec 26.8181143528479 [ 0.0000013353147778616403, 0.5681443214416504, -83.30634307861328 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+✔ five boarding, steering, reverse and wall exit cycles (454.8072ms)
+✔ rain and closure rate lower the allowed approach speed (1.8048ms)
+✔ a faster vehicle approaching the blind spot blocks a lane change (0.3532ms)
+{
+  signal: true,
+  moved: true,
+  passed: true,
+  min: 3.3205925259816764,
+  peak: 0.1870727730410735
+}
+✔ pass a parked car after signaling with continuous forward motion (336.5667ms)
+✔ bus dwells at the Luma curb and departs, observer offset 13 (64.8726ms)
+✔ bus dwells at the Luma curb and departs, observer offset 180 (44.359ms)
+✔ non-overlapping approaches may share the junction but crossing lanes conflict (4.1957ms)
+✔ stopped cars hold through amber and wet stopping distance grows (0.32ms)
+✔ exit room is specific to the turning lane, deck height and vehicle length (0.2906ms)
+✔ four simultaneous full stops clear without contact or starvation in both iteration orders (289.615ms)
+✔ support foot remains fixed under walking and running motion (1.5519ms)
+✔ standing, takeoff and landing blend and return to neutral (0.7506ms)
+✔ turns preserve arclength, lane and heading on both exits (6.0867ms)
+✔ signal has two amber intervals and no conflicting right of way (0.5687ms)
+✔ following traffic brakes for a pedestrian, queues in lane and restarts (357.6223ms)
+✔ garage transactions are atomic and replay-safe (2.5161ms)
+✔ capture before deadline before last film mark, even after dismount (2.0942ms)
+✔ escape, cooldown, exclusive jobs and ten retries (0.8294ms)
+✔ clean lap, ghost storage and visitor fare (0.6313ms)
+✔ all classes make contact, accelerate, turn, brake, recover (391.5031ms)
+✔ anticipates a crossing, ignores a clearing pedestrian and ignores the overpass (1.4464ms)
+✔ launch ramps up rather than jumping to full acceleration, emergency brake is immediate (0.7408ms)
+✔ traffic waits behind a two-lane blockage, then drains in order (214.982ms)
+✔ stop-controlled approach holds before entering the junction (30.9618ms)
+✔ bus doors part at rest, close before moving and stay closed after departure (28.5156ms)
+✔ swept gates reject a reverse, off-road or repeated crossing (2.5584ms)
+✔ upper bridge never turns onto the lower street (3.23ms)
+✔ recovery is placed behind each camera (4.2924ms)
+✔ parking must be continuous, unique settlement and restart (2.5451ms)
+✔ deadline wins parking tie and failure can retry (0.3655ms)
+✔ migrate preserves balance and refuses unknown schema (0.583ms)
+✔ street movement uses map coordinates and leaves the ring timer alone (4.5345ms)
+✔ a solid divider blocks contact and AI pursuit even at arm length (281.4617ms)
+✔ street movement resolves against obstacles before contacts (1.0375ms)
+✔ NPCs react with a delay and counter after a block, not before the animation (2.1264ms)
+✔ every temperament can finish an encounter and end it without a boxing bell (12.5781ms)
+✔ contact direction, balanced step travel, and a player win with no payout (1.3604ms)
+✔ red phase, blocked junction and safe restart in lane (271.4248ms)
+✔ both doors and rear blocked keep the control owner seated (27.5063ms)
+✔ pause rejects accumulated clock and parking progress when no steps run (1.9174ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2215.1064

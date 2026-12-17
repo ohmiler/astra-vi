@@ -1,0 +1,72 @@
+#skirmish {
+  position: absolute;
+  left: 2.4%;
+  top: 4%;
+  width: clamp(216px, 22vw, 360px);
+  background: linear-gradient(105deg, #081521ef, #091424c2);
+  padding: 1em 1.1em;
+  font-size: clamp(12px, 1.13vw, 18px);
+  border-radius: 7px;
+  box-shadow: 0 6px 19px #0003;
+}
+#skirmish .combatant {
+  --stripe: #55ecd3;
+}
+#skirmish .combatant + .combatant {
+  --stripe: #ff8664;
+  margin-top: 0.87em;
+}
+#skirmish .combatant div:first-child {
+  display: flex;
+  gap: 0.56em;
+  align-items: baseline;
+}
+#skirmish b {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-style: italic;
+}
+#skirmish span {
+  font-size: 0.86em;
+  color: var(--stripe);
+  margin-left: auto;
+}
+#skirmish em {
+  min-width: 1.7em;
+  text-align: right;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+#skirmish .meter {
+  height: 0.48em;
+  margin-top: 0.32em;
+  transform: skewX(-19deg);
+  background: #ffffff2b;
+}
+#skirmish .reserve {
+  height: 0.22em;
+  width: 78%;
+  margin-top: 0.21em;
+}
+#skirmish i {
+  display: block;
+  height: 100%;
+  background: var(--stripe);
+  transform-origin: left;
+}
+#skirmish .reserve i {
+  background: #fed37c;
+}
+@media (max-width: 850px) {
+  #hud:has(#skirmish:not([hidden])) #place {
+    display: none;
+  }
+  #hud:has(#skirmish:not([hidden])) #hint {
+    max-width: 61vw;
+    line-height: 2.25;
+    padding: 4px 8px;
+  }
+  #skirmish {
+    padding: 0.68em 0.87em;
+  }
+}

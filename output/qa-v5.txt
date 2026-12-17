@@ -1,0 +1,103 @@
+---- offline
+{ requests: [], errors: [], offline: true, driving: true }
+passed offline
+---- production
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+storage notice Session only · Storage unavailable
+Last Light   ผ่านเส้นเริ่มไปทางเหนือ 14 MPH
+passed production
+---- resilience
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+{
+  modes: [ [ 'Low', [Array] ], [ 'High', [Array] ], [ 'Medium', [Array] ] ],
+  lost: true,
+  reloaded: true
+}
+passed resilience
+---- user
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+photo [
+  [ -11.387441124050659, 1.959355114234488, 2.573875788920175 ],
+  [ -10.853577189732812, 0.005998899004043781, -0.7812969194349026 ]
+] [
+  [ -11.387441124050659, 1.9593813517555467, 2.5738737860441705 ],
+  [ -10.853577189732812, 0.005998899004043781, -0.7812969194349026 ]
+]
+bike [
+  { x: -11, y: 0.0033538651466369362, z: 14.08 },
+  'bike',
+  { x: -11, y: 0.533353865146637, z: 14 },
+  ''
+]
+Focus before and during tab change true [ false, false, 0 ]
+ten cancels [ [ 19, 358, 15, 407, 54 ], [ 19, 358, 15, 407, 54 ] ]
+passed user
+---- motion
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+{
+  enter: 52,
+  exit: 50,
+  door: 1,
+  air: 0.9999983255067906,
+  landing: 0.9183333333333333,
+  sprint: 0.9999999999991191,
+  low: -0.4587601838179729,
+  high: 1.1468974242544578,
+  phases: [],
+  bad: 0,
+  pos: {
+    x: -6.888153059979618,
+    y: -0.000521318486135014,
+    z: -17.937356408885208
+  },
+  walking: true,
+  ground: true
+}
+passed motion
+---- cabin
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+[
+  true,
+  7.283544451242549,
+  -1.018200753677002,
+  {
+    frame: 612,
+    calls: 1154,
+    triangles: 1177330,
+    points: 120,
+    lines: 0
+  }
+]
+passed cabin
+---- fleet
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+suv driver / chase passed
+supercar driver / chase passed
+passed fleet
+---- weather
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+Rear, left and right pixel hashes [ -359099635, -131891114, -483444270 ]
+GPS and mirrors active. Rain, sweep, parked wiper verified.
+[]
+passed weather

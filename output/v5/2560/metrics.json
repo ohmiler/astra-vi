@@ -1,0 +1,52 @@
+{
+  "viewport": [
+    2560,
+    1440
+  ],
+  "stats": {
+    "width": 2560,
+    "height": 1440,
+    "pixelRatio": 1,
+    "shadowSize": 2048,
+    "frame": 116,
+    "calls": 1621,
+    "triangles": 1345580,
+    "points": 0,
+    "lines": 0,
+    "geometries": 270,
+    "textures": 48,
+    "hud": [
+      {
+        "id": "hint",
+        "x": 2117.375,
+        "y": 1341.40625,
+        "width": 383.75,
+        "height": 41
+      },
+      {
+        "id": "radar",
+        "x": 61.4375,
+        "y": 1160.40625,
+        "width": 222,
+        "height": 222
+      },
+      {
+        "id": "status",
+        "x": 2391.171875,
+        "y": 57.59375,
+        "width": 109.953125,
+        "height": 38
+      },
+      {
+        "id": "prompt",
+        "x": 1668.546875,
+        "y": 460.5625,
+        "width": 96.46875,
+        "height": 41
+      }
+    ]
+  },
+  "mean": 0.4307266987321924,
+  "lumaDeviation": 0.22103365104686795,
+  "errors": []
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.qa/
+playwright-report/
+.work-v3/
+/*.zip
+# Keep generated captures local except for tracked examples linked in the docs.
+/output/

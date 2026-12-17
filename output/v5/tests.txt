@@ -1,0 +1,58 @@
+
+> astra-vi@1.0.0 test
+> tsx --test tests/*.test.ts
+
+6 sec 26.8181143528479 [ 0.0000013353147778616403, 0.5681443214416504, -83.30634307861328 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+6 sec 26.81811435026679 [ 0.00000132880609271524, 0.5681443214416504, -83.30633544921875 ]
+✔ five boarding, steering, reverse and wall exit cycles (415.0336ms)
+✔ rain and closure rate lower the allowed approach speed (1.2234ms)
+✔ a faster vehicle approaching the blind spot blocks a lane change (0.4886ms)
+{
+  signal: true,
+  moved: true,
+  passed: true,
+  min: 3.3205925259816764,
+  peak: 0.1870727730410735
+}
+✔ pass a parked car after signaling with continuous forward motion (358.6117ms)
+✔ bus dwells at the Luma curb and departs, observer offset 13 (95.9214ms)
+✔ bus dwells at the Luma curb and departs, observer offset 180 (63.8126ms)
+✔ non-overlapping approaches may share the junction but crossing lanes conflict (4.1357ms)
+✔ stopped cars hold through amber and wet stopping distance grows (0.2955ms)
+✔ exit room is specific to the turning lane, deck height and vehicle length (0.2346ms)
+✔ four simultaneous full stops clear without contact or starvation in both iteration orders (291.8687ms)
+✔ support foot remains fixed under walking and running motion (1.8096ms)
+✔ standing, takeoff and landing blend and return to neutral (0.9881ms)
+✔ turns preserve arclength, lane and heading on both exits (6.5456ms)
+✔ signal has two amber intervals and no conflicting right of way (0.4482ms)
+✔ following traffic brakes for a pedestrian, queues in lane and restarts (372.8224ms)
+✔ garage transactions are atomic and replay-safe (1.2551ms)
+✔ capture before deadline before last film mark, even after dismount (1.0213ms)
+✔ escape, cooldown, exclusive jobs and ten retries (0.6138ms)
+✔ clean lap, ghost storage and visitor fare (0.541ms)
+✔ all classes make contact, accelerate, turn, brake, recover (334.5952ms)
+✔ anticipates a crossing, ignores a clearing pedestrian and ignores the overpass (1.7585ms)
+✔ launch ramps up rather than jumping to full acceleration, emergency brake is immediate (0.9198ms)
+✔ traffic waits behind a two-lane blockage, then drains in order (239.1451ms)
+✔ stop-controlled approach holds before entering the junction (35.7369ms)
+✔ bus doors part at rest, close before moving and stay closed after departure (47.2949ms)
+✔ swept gates reject a reverse, off-road or repeated crossing (0.9135ms)
+✔ upper bridge never turns onto the lower street (1.4429ms)
+✔ recovery is placed behind each camera (3.5158ms)
+✔ parking must be continuous, unique settlement and restart (2.7828ms)
+✔ deadline wins parking tie and failure can retry (0.6669ms)
+✔ migrate preserves balance and refuses unknown schema (0.6892ms)
+✔ red phase, blocked junction and safe restart in lane (326.9132ms)
+✔ both doors and rear blocked keep the control owner seated (31.5153ms)
+✔ pause rejects accumulated clock and parking progress when no steps run (2.1481ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2067.6372

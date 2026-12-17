@@ -1,0 +1,6 @@
+[
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  'ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)'
+]
+roof {"near":[],"log":[[0,-7.5,0.6,-3.8,0,4,"Armed"],[4,-0.4,0.6,-34.6,12,4,"Rolling"],[8,1.5,0.6,-81.8,12,4,"Rolling"],[12,2,1,-129,12,4,"ShotOne"],[16,-7,4,-174.2,12,4,"ShotOne"],[20,-41.1,5,-206.3,12,4,"ShotOne"],[24,-52.4,0.9,-250.7,12,4,"ChoiceOpen"],[28,-51.4,0.6,-297.9,12,4,"ChoiceOpen"],[32,-54.1,0.6,-345.1,12,4,"ChoiceOpen"],[36,-54.1,5,-391.7,12,4,"ChoiceOpen"],[40,-54.1,5.9,-438.7,12,4,"ChoiceOpen"],[44,-56.3,1.2,-486.4,12,4,"ChoiceOpen"],[48,-64.6,4.2,-531.1,12,4,"ChoiceOpen"],[52,-100.3,9,-519.1,12,4,"ChoiceOpen"],[56,-103.8,9.3,-487.3,0,4,"Parking"]],"last":{"x":-103.78417205810547,"y":9.28817081451416,"z":-487.27044677734375},"time":52.833333333331616,"hits":0,"phase":"Resolved","cash":850}
+saved 850
